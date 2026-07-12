@@ -98,7 +98,7 @@ Blinkit-Sales-Analysis/
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/blinkit-sales-analysis.git
+git clone https://github.com/chandan9534/blinkit-sales-analysis.git
 ```
 
 Install required libraries
